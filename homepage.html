@@ -1,0 +1,56 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Home - Pharmacy Management System</title>
+    <link rel="stylesheet" href="style.css" />
+</head>
+
+<body>
+
+    <!-- Reusable Navbar -->
+    <div id="navbar"></div>
+
+    <main class="content">
+        <section class="page">
+            <h1 class="page-title">Welcome to PharmaCare</h1>
+
+            <div class="grid">
+                <div class="card">
+                    <h3>Go to Dashboard</h3>
+                    <button class="btn primary" onclick="location.href='dashboardpage.html'">Open</button>
+                </div>
+
+                <div class="card">
+                    <h3>Manage Inventory</h3>
+                    <button class="btn primary" onclick="location.href='inevtorypage.html'">Open</button>
+                </div>
+
+                <div class="card">
+                    <h3>Sales Section</h3>
+                    <button class="btn primary" onclick="location.href='salepage.html'">Open</button>
+                </div>
+
+                <div class="card">
+                    <h3>Employee Records</h3>
+                    <button class="btn primary" onclick="location.href='employeepage.html'">Open</button>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <footer class="site-footer">© Ahmad Khan</footer>
+
+    <script>
+        fetch('navbar.html')
+            .then(response => response.text())
+            .then(data => {
+                document.getElementById('navbar').innerHTML = data;
+            });
+    </script>
+
+</body>
+
+</html>

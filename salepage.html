@@ -1,0 +1,81 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Sales - Pharmacy Management System</title>
+    <link rel="stylesheet" href="style.css" />
+</head>
+
+<body>
+
+    <!-- Reusable Navbar -->
+    <div id="navbar"></div>
+
+    <main class="content">
+        <section class="page">
+            <h1 class="page-title">Sales</h1>
+
+            <div class="card">
+                <form class="sale-form">
+                    <div class="col">
+                        <label>Barcode / Search</label>
+                        <input type="text" placeholder="Scan or type barcode/name" />
+                    </div>
+                    <div class="col">
+                        <label>Customer</label>
+                        <input type="text" placeholder="Customer name (optional)" />
+                    </div>
+                    <div class="col">
+                        <label>Payment Method</label>
+                        <select>
+                            <option>Cash</option>
+                            <option>Card</option>
+                        </select>
+                    </div>
+                    <div class="actions">
+                        <button class="btn">Add to Cart</button>
+                        <button class="btn primary">Complete Sale</button>
+                    </div>
+                </form>
+            </div>
+
+            <div class="card">
+                <h3>Cart</h3>
+                <table class="table full">
+                    <thead>
+                        <tr>
+                            <th>Item</th>
+                            <th>Qty</th>
+                            <th>Price</th>
+                            <th>Total</th>
+                        </tr>
+                    </thead>
+                    <tbody>
+                        <tr>
+                            <td>Paracetamol 500mg</td>
+                            <td>2</td>
+                            <td>PKR 25</td>
+                            <td>PKR 50</td>
+                        </tr>
+                    </tbody>
+                </table>
+            </div>
+
+        </section>
+    </main>
+
+    <footer class="site-footer">© Ahmad Khan</footer>
+
+    <script>
+        fetch('navbar.html')
+            .then(response => response.text())
+            .then(data => {
+                document.getElementById('navbar').innerHTML = data;
+            });
+    </script>
+
+</body>
+
+</html>

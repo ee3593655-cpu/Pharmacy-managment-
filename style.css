@@ -1,0 +1,320 @@
+/* -------------------------------
+   GLOBAL STYLES (applies to all pages)
+   Folder: css/style.css
+---------------------------------*/
+:root {
+    --bg: #f4f6f8;
+    --card: #ffffff;
+    --primary: #2913b4;
+    --muted: #6b7280;
+    --accent: #ff7043;
+    --border: #2b6bdb;
+}
+
+* {
+    box-sizing: border-box;
+}
+
+html,
+body {
+    height: 100%
+}
+
+body {
+    margin: 0;
+    font-family: Inter, system-ui, -apple-system, 'Segoe UI', Roboto, 'Helvetica Neue', Arial;
+    background: var(--bg);
+    color: #111827;
+}
+
+/* -------------------------------
+   NAVBAR / TOPBAR
+   Folder: common for all pages
+---------------------------------*/
+.topbar {
+    height: 64px;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    padding: 0 18px;
+    background: linear-gradient(90deg, var(--primary), #d32f2f);
+    color: white;
+}
+
+.topbar .brand {
+    font-weight: 700;
+    font-size: 18px
+}
+
+.topnav {
+    display: flex;
+    gap: 12px;
+    align-items: center
+}
+
+.topnav a {
+    color: rgba(255, 255, 255, 0.95);
+    text-decoration: none;
+    padding: 6px 8px;
+    border-radius: 6px
+}
+
+.topnav a.active,
+.topnav a:hover {
+    background: rgba(255, 255, 255, 0.12)
+}
+
+/* -------------------------------
+   SIDEBAR (optional, for dashboard pages)
+   Folder: dashboard/
+---------------------------------*/
+.sidebar {
+    width: 260px;
+    background: var(--card);
+    border-right: 1px solid var(--border);
+    padding: 18px;
+}
+
+.profile {
+    display: flex;
+    gap: 12px;
+    align-items: center;
+    margin-bottom: 14px
+}
+
+.avatar {
+    width: 48px;
+    height: 48px;
+    border-radius: 8px;
+    background: var(--accent);
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    color: white;
+    font-weight: 700
+}
+
+.side-menu {
+    list-style: none;
+    padding: 0;
+    margin: 12px 0
+}
+
+.side-menu li {
+    margin: 8px 0
+}
+
+.side-menu a {
+    text-decoration: none;
+    color: var(--muted);
+    display: block;
+    padding: 8px;
+    border-radius: 6px
+}
+
+.side-menu a:hover {
+    background: #f3f4f6;
+    color: #111827
+}
+
+.sidebar-footer {
+    font-size: 12px;
+    color: var(--muted);
+    margin-top: 22px
+}
+
+/* -------------------------------
+   MAIN CONTENT
+   Folder: all pages
+---------------------------------*/
+.content {
+    flex: 1;
+    padding: 22px
+}
+
+.page {
+    margin-bottom: 30px
+}
+
+.page-title {
+    margin: 0 0 12px 0;
+    font-size: 20px
+}
+
+/* -------------------------------
+   GRID / CARDS
+   Folder: dashboard, home
+---------------------------------*/
+.grid {
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    gap: 16px
+}
+
+.stats {
+    grid-template-columns: repeat(4, 1fr)
+}
+
+.card {
+    background: var(--card);
+    padding: 16px;
+    border-radius: 10px;
+    box-shadow: 0 1px 4px rgba(16, 24, 40, 0.04);
+    border: 1px solid var(--border)
+}
+
+.card.wide {
+    grid-column: 1 / -1
+}
+
+.card.small {
+    padding: 12px
+}
+
+.stat .big {
+    font-size: 20px;
+    font-weight: 700;
+    margin-top: 8px
+}
+
+.placeholder {
+    height: 120px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    color: var(--muted);
+    background: #fbfbfc;
+    border-radius: 6px
+}
+
+/* -------------------------------
+   TABLES
+   Folder: inventory, sales, employees
+---------------------------------*/
+.table {
+    width: 100%;
+    border-collapse: collapse
+}
+
+.table th,
+.table td {
+    padding: 10px;
+    border-bottom: 1px solid #f1f3f5;
+    text-align: left;
+    font-size: 14px
+}
+
+.table.full th {
+    background: #fafafa
+}
+
+/* -------------------------------
+   FORMS
+   Folder: inventory, sales, login, settings
+---------------------------------*/
+.form-inline {
+    display: flex;
+    gap: 10px;
+    flex-wrap: wrap
+}
+
+.form-inline input,
+.form-inline select {
+    padding: 10px;
+    border: 1px solid var(--border);
+    border-radius: 8px
+}
+
+.sale-form {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 12px
+}
+
+.sale-form .actions {
+    grid-column: 1 / -1;
+    display: flex;
+    gap: 10px
+}
+
+.auth-card {
+    max-width: 320px;
+    max-height: 800px;
+    align-items: center;
+    margin: 40px auto;
+    padding: 22px;
+    background: var(--card);
+    border-radius: 50px
+}
+
+.login-page {
+    background: linear-gradient(180deg, rgba(0, 0, 0, 0.02), transparent)
+}
+
+.settings-form input {
+    display: block;
+    padding: 10px;
+    border-radius: 8px;
+    border: 1px solid var(--border);
+    width: 100%;
+    margin-bottom: 10px
+}
+
+/* -------------------------------
+   BUTTONS
+   Folder: all pages
+---------------------------------*/
+.btn {
+    background: transparent;
+    border: 1px solid var(--primary);
+    padding: 8px 12px;
+    border-radius: 8px;
+    cursor: pointer
+}
+
+.btn.ghost {
+    background: transparent;
+    border-color: var(--border)
+}
+
+.btn.small {
+    padding: 6px 8px;
+    font-size: 13px
+}
+
+.btn.primary {
+    background: var(--primary);
+    color: white;
+    border-color: var(--primary)
+}
+
+/* -------------------------------
+   FOOTER
+   Folder: all pages
+---------------------------------*/
+.site-footer {
+    text-align: center;
+    padding: 20px;
+    color: var(--muted)
+}
+
+/* -------------------------------
+   RESPONSIVE
+---------------------------------*/
+@media (max-width:900px) {
+    .sidebar {
+        display: none
+    }
+
+    .hamburger {
+        display: block
+    }
+
+    .grid {
+        grid-template-columns: 1fr
+    }
+
+    .stats {
+        grid-template-columns: repeat(2, 1fr)
+    }
+}

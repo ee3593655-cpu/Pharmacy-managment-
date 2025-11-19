@@ -1,0 +1,84 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Inventory - Pharmacy Management System</title>
+    <link rel="stylesheet" href="style.css" />
+</head>
+
+<body>
+
+    <!-- Reusable Navbar -->
+    <div id="navbar"></div>
+
+    <main class="content">
+        <section class="page">
+            <h1 class="page-title">Inventory</h1>
+
+            <div class="card">
+                <form class="form-inline">
+                    <input type="text" placeholder="Search by name or barcode" />
+                    <select>
+                        <option value="all">All categories</option>
+                    </select>
+                    <button class="btn">Search</button>
+                    <button class="btn ghost">Add New Medicine</button>
+                </form>
+            </div>
+
+            <div class="card">
+                <table class="table full">
+                    <thead>
+                        <tr>
+                            <th>Barcode</th>
+                            <th>Name</th>
+                            <th>Batch</th>
+                            <th>Expiry</th>
+                            <th>Qty</th>
+                            <th>Price</th>
+                            <th>Actions</th>
+                        </tr>
+                    </thead>
+                    <tbody>
+                        <tr>
+                            <td>8901234567890</td>
+                            <td>Paracetamol 500mg</td>
+                            <td>B-2201</td>
+                            <td>2026-08-01</td>
+                            <td>120</td>
+                            <td>PKR 25</td>
+                            <td><button class="btn small">Edit</button> <button class="btn small ghost">Delete</button>
+                            </td>
+                        </tr>
+                        <tr>
+                            <td>8901234567891</td>
+                            <td>Amoxicillin 250mg</td>
+                            <td>B-2202</td>
+                            <td>2025-12-20</td>
+                            <td>40</td>
+                            <td>PKR 60</td>
+                            <td><button class="btn small">Edit</button> <button class="btn small ghost">Delete</button>
+                            </td>
+                        </tr>
+                    </tbody>
+                </table>
+            </div>
+
+        </section>
+    </main>
+
+    <footer class="site-footer">© Ahmad Khan</footer>
+
+    <script>
+        fetch('navbar.html')
+            .then(response => response.text())
+            .then(data => {
+                document.getElementById('navbar').innerHTML = data;
+            });
+    </script>
+
+</body>
+
+</html>

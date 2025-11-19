@@ -1,0 +1,88 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Dashboard - Pharmacy Management System</title>
+    <link rel="stylesheet" href="style.css" />
+</head>
+
+<body>
+
+    <!-- Reusable Navbar -->
+    <div id="navbar"></div>
+
+    <main class="content">
+        <section class="page">
+            <h1 class="page-title">Dashboard</h1>
+
+            <div class="grid stats">
+                <div class="card stat">
+                    <h3>Today's Sales</h3>
+                    <p class="big">PKR 45,230</p>
+                </div>
+                <div class="card stat">
+                    <h3>Low Stock Items</h3>
+                    <p class="big">8</p>
+                </div>
+                <div class="card stat">
+                    <h3>Expired Today</h3>
+                    <p class="big">0</p>
+                </div>
+                <div class="card stat">
+                    <h3>Active Employees</h3>
+                    <p class="big">2</p>
+                </div>
+            </div>
+
+            <div class="grid">
+                <div class="card wide">
+                    <h3>Sales Overview</h3>
+                    <div class="placeholder">[Graph placeholder]</div>
+                </div>
+
+                <div class="card">
+                    <h3>Recent Sales</h3>
+                    <table class="table">
+                        <thead>
+                            <tr>
+                                <th>Invoice</th>
+                                <th>Customer</th>
+                                <th>Total</th>
+                                <th>Time</th>
+                            </tr>
+                        </thead>
+                        <tbody>
+                            <tr>
+                                <td>#INV-1021</td>
+                                <td>Walk-in</td>
+                                <td>PKR 1,250</td>
+                                <td>10:32</td>
+                            </tr>
+                            <tr>
+                                <td>#INV-1020</td>
+                                <td>Ali</td>
+                                <td>PKR 850</td>
+                                <td>09:50</td>
+                            </tr>
+                        </tbody>
+                    </table>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <footer class="site-footer">© Ahmad Khan</footer>
+
+    <script>
+        fetch('navbar.html')
+            .then(response => response.text())
+            .then(data => {
+                document.getElementById('navbar').innerHTML = data;
+            });
+    </script>
+
+</body>
+
+</html>
